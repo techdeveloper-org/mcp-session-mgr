@@ -1,6 +1,6 @@
 ![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-blue)
 ![License MIT](https://img.shields.io/badge/License-MIT-green)
-![Part of claude-workflow-engine](https://img.shields.io/badge/part%20of-claude--workflow--engine-orange)
+![Part of ai-native-sdlc-engine](https://img.shields.io/badge/part%20of-claude--workflow--engine-orange)
 
 # mcp-session-mgr
 
@@ -144,11 +144,11 @@ requires no API keys.
 {
   "tool": "session_create",
   "arguments": {
-    "project": "claude-workflow-engine",
+    "project": "ai-native-sdlc-engine",
     "task_type": "Implementation",
     "skill": "python-backend-engineer",
     "prompt": "Add Redis caching layer to the FastAPI service",
-    "project_cwd": "/Users/dev/repos/claude-workflow-engine"
+    "project_cwd": "/Users/dev/repos/ai-native-sdlc-engine"
   }
 }
 ```
@@ -159,8 +159,8 @@ Response:
 {
   "success": true,
   "session_id": "SESSION-20260414-093015-K7PX",
-  "project": "claude-workflow-engine",
-  "tags": ["claude-workflow-engine", "fastapi", "implementation", "python-backend-engineer", "redis"],
+  "project": "ai-native-sdlc-engine",
+  "tags": ["ai-native-sdlc-engine", "fastapi", "implementation", "python-backend-engineer", "redis"],
   "created_at": "2026-04-14T09:30:15.421083"
 }
 ```
@@ -177,7 +177,7 @@ Response:
     "skill": "python-backend-engineer",
     "complexity": 14,
     "model": "SONNET",
-    "cwd": "/Users/dev/repos/claude-workflow-engine",
+    "cwd": "/Users/dev/repos/ai-native-sdlc-engine",
     "plan_mode": false,
     "context_pct": 22,
     "supplementary_skills": "redis-core,performance-optimization"
@@ -251,7 +251,7 @@ Response:
 ## Integration with Claude Workflow Engine
 
 `mcp-session-mgr` is one of 13 MCP servers in the
-[Claude Workflow Engine](https://github.com/techdeveloper-org/claude-workflow-engine)
+[Claude Workflow Engine](https://github.com/techdeveloper-org/ai-native-sdlc-engine)
 ecosystem — a LangGraph orchestration pipeline for automating Claude Code development
 workflows across an 8-step execution model (Pre-0, Step 0, Steps 8-14).
 
